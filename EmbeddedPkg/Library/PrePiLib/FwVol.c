@@ -395,7 +395,7 @@ FfsProcessSection (
       return EFI_SUCCESS;
     } else if ((Section->Type == EFI_SECTION_COMPRESSION) || (Section->Type == EFI_SECTION_GUID_DEFINED)) {
       CHAR8   *CompressedData;
-      UINT32  CompressionSectionHeaderSize;
+      UINT32  CompressionSectionHeaderSize = 0;
       VOID    *ScratchBuffer;
       UINT32  ScratchBufferSize;
 
